@@ -1,0 +1,4975 @@
+{
+ "id": "fr_valley_5",
+ "lang": "fr",
+ "title": "La vallée derrière la neige (5)",
+ "author": "Armen",
+ "level": "B1",
+ "series": "La vallée derrière la neige",
+ "episode": "5",
+ "note": "The winter gets harder, and one afternoon the boys see that their bois, firewood, is almost gone. Someone has to go out and find more, with dark clouds in the sky.",
+ "intro": "audio/intro.mp3",
+ "intro_ms": 17690,
+ "silence": "audio/silence.mp3",
+ "segments": [
+  {
+   "fr": "L'hiver est devenu plus dur.",
+   "en": "Winter became harsher.",
+   "para": 1,
+   "glosses": [],
+   "words": [
+    [
+     "hiver",
+     "winter"
+    ],
+    [
+     "est devenu",
+     "became"
+    ],
+    [
+     "plus dur",
+     "harder"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s001_fr.mp3",
+    "en": "audio/s001_en.mp3",
+    "wd": "audio/s001_wd.mp3"
+   },
+   "ms": {
+    "fr": 2510,
+    "en": 1970,
+    "wd": 9080
+   },
+   "bank": {
+    "fr": [
+     48890,
+     2510
+    ],
+    "en": [
+     51800,
+     1970
+    ],
+    "wd": [
+     54170,
+     9080
+    ],
+    "wp": [
+     [
+      54170,
+      2380
+     ],
+     [
+      56950,
+      2510
+     ],
+     [
+      59860,
+      2540
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Parfois, le vent soufflait si fort que la neige bouchait presque l'entrée de l'abri.",
+   "en": "Sometimes the wind blew so hard that the snow almost blocked the entrance of their shelter.",
+   "para": 1,
+   "glosses": [],
+   "words": [
+    [
+     "Parfois",
+     "sometimes"
+    ],
+    [
+     "vent",
+     "wind"
+    ],
+    [
+     "soufflait",
+     "blew"
+    ],
+    [
+     "si fort",
+     "so hard"
+    ],
+    [
+     "neige",
+     "snow"
+    ],
+    [
+     "bouchait",
+     "blocked"
+    ],
+    [
+     "presque",
+     "almost"
+    ],
+    [
+     "entrée",
+     "entrance"
+    ],
+    [
+     "abri",
+     "shelter"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s002_fr.mp3",
+    "en": "audio/s002_en.mp3",
+    "wd": "audio/s002_wd.mp3"
+   },
+   "ms": {
+    "fr": 5450,
+    "en": 5290,
+    "wd": 25780
+   },
+   "bank": {
+    "fr": [
+     63650,
+     5450
+    ],
+    "en": [
+     69500,
+     5290
+    ],
+    "wd": [
+     75190,
+     25780
+    ],
+    "wp": [
+     [
+      75190,
+      2510
+     ],
+     [
+      78100,
+      2110
+     ],
+     [
+      80610,
+      2370
+     ],
+     [
+      83379,
+      2840
+     ],
+     [
+      86620,
+      2309
+     ],
+     [
+      89330,
+      2320
+     ],
+     [
+      92050,
+      2400
+     ],
+     [
+      94850,
+      2450
+     ],
+     [
+      97700,
+      2420
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Chaque matin, les garçons devaient la dégager avant de pouvoir sortir.",
+   "en": "Every morning, the boys had to clear it before they could go outside.",
+   "para": 1,
+   "glosses": [
+    {
+     "fr": "dégager",
+     "en": "to clear"
+    }
+   ],
+   "words": [
+    [
+     "Chaque",
+     "every"
+    ],
+    [
+     "matin",
+     "morning"
+    ],
+    [
+     "garçons",
+     "boys"
+    ],
+    [
+     "devaient",
+     "had to"
+    ],
+    [
+     "la",
+     "it"
+    ],
+    [
+     "dégager",
+     "to clear"
+    ],
+    [
+     "avant",
+     "before"
+    ],
+    [
+     "pouvoir",
+     "being able"
+    ],
+    [
+     "sortir",
+     "to go out"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s003_fr.mp3",
+    "en": "audio/s003_en.mp3",
+    "gl": "audio/s003_gl.mp3",
+    "wd": "audio/s003_wd.mp3"
+   },
+   "ms": {
+    "fr": 5030,
+    "en": 4250,
+    "gl": 3580,
+    "wd": 25570
+   },
+   "bank": {
+    "fr": [
+     101370,
+     5030
+    ],
+    "en": [
+     106800,
+     4250
+    ],
+    "gl": [
+     111450,
+     3580
+    ],
+    "wd": [
+     115430,
+     25570
+    ],
+    "wp": [
+     [
+      115430,
+      2190
+     ],
+     [
+      118020,
+      2309
+     ],
+     [
+      120730,
+      2410
+     ],
+     [
+      123539,
+      2290
+     ],
+     [
+      126230,
+      1950
+     ],
+     [
+      128580,
+      2700
+     ],
+     [
+      131680,
+      2280
+     ],
+     [
+      134360,
+      2700
+     ],
+     [
+      137460,
+      2690
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Un après-midi, ils ont vu que le tas de bois avait presque disparu.",
+   "en": "One afternoon, they noticed that the firewood they had collected was almost gone.",
+   "para": 2,
+   "glosses": [
+    {
+     "fr": "tas",
+     "en": "pile"
+    }
+   ],
+   "words": [
+    [
+     "après-midi",
+     "afternoon"
+    ],
+    [
+     "ont vu",
+     "saw"
+    ],
+    [
+     "tas",
+     "pile"
+    ],
+    [
+     "bois",
+     "wood"
+    ],
+    [
+     "avait",
+     "had"
+    ],
+    [
+     "presque",
+     "almost"
+    ],
+    [
+     "disparu",
+     "disappeared"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s004_fr.mp3",
+    "en": "audio/s004_en.mp3",
+    "gl": "audio/s004_gl.mp3",
+    "wd": "audio/s004_wd.mp3"
+   },
+   "ms": {
+    "fr": 4670,
+    "en": 4750,
+    "gl": 2750,
+    "wd": 19560
+   },
+   "bank": {
+    "fr": [
+     141400,
+     4670
+    ],
+    "en": [
+     146470,
+     4750
+    ],
+    "gl": [
+     151620,
+     2750
+    ],
+    "wd": [
+     154770,
+     19560
+    ],
+    "wp": [
+     [
+      154770,
+      2750
+     ],
+     [
+      157920,
+      2170
+     ],
+     [
+      160490,
+      2100
+     ],
+     [
+      162990,
+      2150
+     ],
+     [
+      165540,
+      2100
+     ],
+     [
+      168040,
+      2400
+     ],
+     [
+      170840,
+      2640
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Gor a examiné les derniers morceaux. « On en a assez pour ce soir, et peut-être demain matin. »",
+   "en": "Gor examined the remaining pieces. \"We have enough for tonight and perhaps tomorrow morning.\"",
+   "para": 2,
+   "glosses": [],
+   "words": [
+    [
+     "a examiné",
+     "examined"
+    ],
+    [
+     "derniers",
+     "last"
+    ],
+    [
+     "morceaux",
+     "pieces"
+    ],
+    [
+     "en",
+     "of it"
+    ],
+    [
+     "assez",
+     "enough"
+    ],
+    [
+     "ce soir",
+     "tonight"
+    ],
+    [
+     "peut-être",
+     "perhaps"
+    ],
+    [
+     "demain",
+     "tomorrow"
+    ],
+    [
+     "matin",
+     "morning"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s005_fr.mp3",
+    "en": "audio/s005_en.mp3",
+    "wd": "audio/s005_wd.mp3"
+   },
+   "ms": {
+    "fr": 7220,
+    "en": 5500,
+    "wd": 25790
+   },
+   "bank": {
+    "fr": [
+     174730,
+     7220
+    ],
+    "en": [
+     182350,
+     5500
+    ],
+    "wd": [
+     188250,
+     25790
+    ],
+    "wp": [
+     [
+      188250,
+      2780
+     ],
+     [
+      191430,
+      2420
+     ],
+     [
+      194250,
+      2440
+     ],
+     [
+      197090,
+      1960
+     ],
+     [
+      199450,
+      2260
+     ],
+     [
+      202110,
+      2560
+     ],
+     [
+      205070,
+      2650
+     ],
+     [
+      208120,
+      2360
+     ],
+     [
+      210880,
+      2309
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Arsen a regardé dehors. « Il faut en ramasser d'autre. »",
+   "en": "Arsen looked outside. \"We need to collect more.\"",
+   "para": 2,
+   "glosses": [],
+   "words": [
+    [
+     "a regardé",
+     "looked"
+    ],
+    [
+     "dehors",
+     "outside"
+    ],
+    [
+     "Il faut",
+     "we must"
+    ],
+    [
+     "ramasser",
+     "to collect"
+    ],
+    [
+     "autre",
+     "more"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s006_fr.mp3",
+    "en": "audio/s006_en.mp3",
+    "wd": "audio/s006_wd.mp3"
+   },
+   "ms": {
+    "fr": 4980,
+    "en": 3440,
+    "wd": 14790
+   },
+   "bank": {
+    "fr": [
+     214440,
+     4980
+    ],
+    "en": [
+     219820,
+     3440
+    ],
+    "wd": [
+     223660,
+     14790
+    ],
+    "wp": [
+     [
+      223660,
+      2460
+     ],
+     [
+      226520,
+      2510
+     ],
+     [
+      229430,
+      2400
+     ],
+     [
+      232230,
+      2770
+     ],
+     [
+      235400,
+      2200
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "« Pas aujourd'hui », a dit Mika. « Regarde les nuages. »",
+   "en": "\"Not today,\" Mika said. \"Look at the clouds.\"",
+   "para": 2,
+   "glosses": [],
+   "words": [
+    [
+     "Pas",
+     "not"
+    ],
+    [
+     "aujourd'hui",
+     "today"
+    ],
+    [
+     "a dit",
+     "said"
+    ],
+    [
+     "Regarde",
+     "look at"
+    ],
+    [
+     "nuages",
+     "clouds"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s007_fr.mp3",
+    "en": "audio/s007_en.mp3",
+    "wd": "audio/s007_wd.mp3"
+   },
+   "ms": {
+    "fr": 4930,
+    "en": 3470,
+    "wd": 14200
+   },
+   "bank": {
+    "fr": [
+     238850,
+     4930
+    ],
+    "en": [
+     244180,
+     3470
+    ],
+    "wd": [
+     248050,
+     14200
+    ],
+    "wp": [
+     [
+      248050,
+      2030
+     ],
+     [
+      250480,
+      2500
+     ],
+     [
+      253380,
+      2220
+     ],
+     [
+      256000,
+      2520
+     ],
+     [
+      258920,
+      2480
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Le ciel était de nouveau sombre, et le vent devenait plus fort.",
+   "en": "The sky was dark again, and the wind was getting stronger.",
+   "para": 2,
+   "glosses": [],
+   "words": [
+    [
+     "ciel",
+     "sky"
+    ],
+    [
+     "de nouveau",
+     "again"
+    ],
+    [
+     "sombre",
+     "dark"
+    ],
+    [
+     "vent",
+     "wind"
+    ],
+    [
+     "devenait",
+     "was becoming"
+    ],
+    [
+     "plus fort",
+     "stronger"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s008_fr.mp3",
+    "en": "audio/s008_en.mp3",
+    "wd": "audio/s008_wd.mp3"
+   },
+   "ms": {
+    "fr": 4310,
+    "en": 3850,
+    "wd": 17440
+   },
+   "bank": {
+    "fr": [
+     262650,
+     4310
+    ],
+    "en": [
+     267360,
+     3850
+    ],
+    "wd": [
+     271610,
+     17440
+    ],
+    "wp": [
+     [
+      271610,
+      2320
+     ],
+     [
+      274330,
+      2460
+     ],
+     [
+      277190,
+      2320
+     ],
+     [
+      279910,
+      2110
+     ],
+     [
+      282420,
+      2690
+     ],
+     [
+      285510,
+      2690
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "« On ne peut pas attendre éternellement », a répondu Arsen.",
+   "en": "\"We can't wait forever,\" Arsen replied.",
+   "para": 2,
+   "glosses": [],
+   "words": [
+    [
+     "peut",
+     "can"
+    ],
+    [
+     "pas",
+     "not"
+    ],
+    [
+     "attendre",
+     "wait"
+    ],
+    [
+     "éternellement",
+     "forever"
+    ],
+    [
+     "a répondu",
+     "replied"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s009_fr.mp3",
+    "en": "audio/s009_en.mp3",
+    "wd": "audio/s009_wd.mp3"
+   },
+   "ms": {
+    "fr": 3920,
+    "en": 3100,
+    "wd": 14280
+   },
+   "bank": {
+    "fr": [
+     289450,
+     3920
+    ],
+    "en": [
+     293770,
+     3100
+    ],
+    "wd": [
+     297270,
+     14280
+    ],
+    "wp": [
+     [
+      297270,
+      2070
+     ],
+     [
+      299740,
+      2030
+     ],
+     [
+      302170,
+      2370
+     ],
+     [
+      304940,
+      2640
+     ],
+     [
+      307980,
+      2720
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Gor a réfléchi un moment.",
+   "en": "Gor thought for a moment.",
+   "para": 2,
+   "glosses": [],
+   "words": [
+    [
+     "a réfléchi",
+     "thought"
+    ],
+    [
+     "moment",
+     "moment"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s010_fr.mp3",
+    "en": "audio/s010_en.mp3",
+    "wd": "audio/s010_wd.mp3"
+   },
+   "ms": {
+    "fr": 2210,
+    "en": 1900,
+    "wd": 6100
+   },
+   "bank": {
+    "fr": [
+     311950,
+     2210
+    ],
+    "en": [
+     314560,
+     1900
+    ],
+    "wd": [
+     316860,
+     6100
+    ],
+    "wp": [
+     [
+      316860,
+      2570
+     ],
+     [
+      319830,
+      2280
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "« Il y a un groupe d'arbres pas loin d'ici. On y trouvera sans doute des branches sèches. »",
+   "en": "\"There's a group of trees not far from here. We can probably find dry branches there.\"",
+   "para": 2,
+   "glosses": [],
+   "words": [
+    [
+     "Il y a",
+     "there is"
+    ],
+    [
+     "groupe",
+     "group"
+    ],
+    [
+     "arbres",
+     "trees"
+    ],
+    [
+     "pas loin",
+     "not far"
+    ],
+    [
+     "ici",
+     "here"
+    ],
+    [
+     "y",
+     "there"
+    ],
+    [
+     "trouvera",
+     "will find"
+    ],
+    [
+     "sans doute",
+     "probably"
+    ],
+    [
+     "branches",
+     "branches"
+    ],
+    [
+     "sèches",
+     "dry"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s011_fr.mp3",
+    "en": "audio/s011_en.mp3",
+    "wd": "audio/s011_wd.mp3"
+   },
+   "ms": {
+    "fr": 6080,
+    "en": 5270,
+    "wd": 28510
+   },
+   "bank": {
+    "fr": [
+     323360,
+     6080
+    ],
+    "en": [
+     329840,
+     5270
+    ],
+    "wd": [
+     335510,
+     28510
+    ],
+    "wp": [
+     [
+      335510,
+      2460
+     ],
+     [
+      338370,
+      2100
+     ],
+     [
+      340870,
+      2360
+     ],
+     [
+      343629,
+      2580
+     ],
+     [
+      346610,
+      2210
+     ],
+     [
+      349220,
+      2290
+     ],
+     [
+      351910,
+      2520
+     ],
+     [
+      354830,
+      2570
+     ],
+     [
+      357800,
+      2600
+     ],
+     [
+      360800,
+      2370
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "« J'y vais », a dit Arsen. « Je viens avec toi », a répondu Gor.",
+   "en": "\"I'll go,\" Arsen said. \"I'm coming with you,\" Gor answered.",
+   "para": 2,
+   "glosses": [],
+   "words": [
+    [
+     "J'y vais",
+     "I'll go"
+    ],
+    [
+     "a dit",
+     "said"
+    ],
+    [
+     "viens",
+     "am coming"
+    ],
+    [
+     "toi",
+     "you"
+    ],
+    [
+     "a répondu",
+     "answered"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s012_fr.mp3",
+    "en": "audio/s012_en.mp3",
+    "wd": "audio/s012_wd.mp3"
+   },
+   "ms": {
+    "fr": 5870,
+    "en": 3810,
+    "wd": 14430
+   },
+   "bank": {
+    "fr": [
+     364420,
+     5870
+    ],
+    "en": [
+     370690,
+     3810
+    ],
+    "wd": [
+     374900,
+     14430
+    ],
+    "wp": [
+     [
+      374900,
+      2450
+     ],
+     [
+      377750,
+      2220
+     ],
+     [
+      380370,
+      2530
+     ],
+     [
+      383300,
+      2130
+     ],
+     [
+      385830,
+      2650
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Mika voulait les accompagner.",
+   "en": "Mika wanted to join them.",
+   "para": 2,
+   "glosses": [],
+   "words": [
+    [
+     "voulait",
+     "wanted"
+    ],
+    [
+     "les",
+     "them"
+    ],
+    [
+     "accompagner",
+     "to go with"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s013_fr.mp3",
+    "en": "audio/s013_en.mp3",
+    "wd": "audio/s013_wd.mp3"
+   },
+   "ms": {
+    "fr": 2460,
+    "en": 2000,
+    "wd": 8580
+   },
+   "bank": {
+    "fr": [
+     389730,
+     2460
+    ],
+    "en": [
+     392590,
+     2000
+    ],
+    "wd": [
+     394990,
+     8580
+    ],
+    "wp": [
+     [
+      394990,
+      2200
+     ],
+     [
+      397590,
+      2000
+     ],
+     [
+      399990,
+      2730
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Mais ils ont décidé que quelqu'un devait rester à l'abri avec Levon.",
+   "en": "But they agreed that someone should stay at the shelter with Levon.",
+   "para": 2,
+   "glosses": [],
+   "words": [
+    [
+     "ont décidé",
+     "decided"
+    ],
+    [
+     "quelqu'un",
+     "someone"
+    ],
+    [
+     "devait",
+     "had to"
+    ],
+    [
+     "rester",
+     "to stay"
+    ],
+    [
+     "abri",
+     "shelter"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s014_fr.mp3",
+    "en": "audio/s014_en.mp3",
+    "wd": "audio/s014_wd.mp3"
+   },
+   "ms": {
+    "fr": 4400,
+    "en": 3670,
+    "wd": 14500
+   },
+   "bank": {
+    "fr": [
+     403970,
+     4400
+    ],
+    "en": [
+     408770,
+     3670
+    ],
+    "wd": [
+     412840,
+     14500
+    ],
+    "wp": [
+     [
+      412840,
+      2560
+     ],
+     [
+      415800,
+      2370
+     ],
+     [
+      418570,
+      2290
+     ],
+     [
+      421260,
+      2410
+     ],
+     [
+      424070,
+      2420
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Avant de partir, Arsen a vérifié le matériel.",
+   "en": "Before leaving, Arsen checked their equipment.",
+   "para": 2,
+   "glosses": [],
+   "words": [
+    [
+     "Avant",
+     "before"
+    ],
+    [
+     "partir",
+     "leaving"
+    ],
+    [
+     "a vérifié",
+     "checked"
+    ],
+    [
+     "matériel",
+     "equipment"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s015_fr.mp3",
+    "en": "audio/s015_en.mp3",
+    "wd": "audio/s015_wd.mp3"
+   },
+   "ms": {
+    "fr": 3950,
+    "en": 2970,
+    "wd": 12050
+   },
+   "bank": {
+    "fr": [
+     427740,
+     3950
+    ],
+    "en": [
+     432090,
+     2970
+    ],
+    "wd": [
+     435460,
+     12050
+    ],
+    "wp": [
+     [
+      435460,
+      2280
+     ],
+     [
+      438140,
+      2420
+     ],
+     [
+      440960,
+      2540
+     ],
+     [
+      443900,
+      2760
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "« Restez à l'intérieur. N'allez nulle part, sauf en cas d'urgence. »",
+   "en": "\"Stay inside. Don't go anywhere unless there's an emergency.\"",
+   "para": 2,
+   "glosses": [
+    {
+     "fr": "urgence",
+     "en": "emergency"
+    }
+   ],
+   "words": [
+    [
+     "Restez",
+     "stay"
+    ],
+    [
+     "à l'intérieur",
+     "inside"
+    ],
+    [
+     "allez",
+     "go"
+    ],
+    [
+     "nulle part",
+     "nowhere"
+    ],
+    [
+     "sauf",
+     "except"
+    ],
+    [
+     "en cas d'",
+     "in case of"
+    ],
+    [
+     "urgence",
+     "emergency"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s016_fr.mp3",
+    "en": "audio/s016_en.mp3",
+    "gl": "audio/s016_gl.mp3",
+    "wd": "audio/s016_wd.mp3"
+   },
+   "ms": {
+    "fr": 5600,
+    "en": 4160,
+    "gl": 3910,
+    "wd": 20900
+   },
+   "bank": {
+    "fr": [
+     447910,
+     5600
+    ],
+    "en": [
+     453910,
+     4160
+    ],
+    "gl": [
+     458470,
+     3910
+    ],
+    "wd": [
+     462780,
+     20900
+    ],
+    "wp": [
+     [
+      462780,
+      2230
+     ],
+     [
+      465410,
+      2750
+     ],
+     [
+      468560,
+      2100
+     ],
+     [
+      471060,
+      2610
+     ],
+     [
+      474070,
+      2470
+     ],
+     [
+      476940,
+      2570
+     ],
+     [
+      479910,
+      2920
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Levon a souri. « Oui, capitaine. »",
+   "en": "Levon smiled. \"Yes, captain.\"",
+   "para": 2,
+   "glosses": [],
+   "words": [
+    [
+     "a souri",
+     "smiled"
+    ],
+    [
+     "Oui",
+     "yes"
+    ],
+    [
+     "capitaine",
+     "captain"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s017_fr.mp3",
+    "en": "audio/s017_en.mp3",
+    "wd": "audio/s017_wd.mp3"
+   },
+   "ms": {
+    "fr": 4340,
+    "en": 3010,
+    "wd": 8960
+   },
+   "bank": {
+    "fr": [
+     484080,
+     4340
+    ],
+    "en": [
+     488820,
+     3010
+    ],
+    "wd": [
+     492230,
+     8960
+    ],
+    "wp": [
+     [
+      492230,
+      2470
+     ],
+     [
+      495100,
+      2190
+     ],
+     [
+      497690,
+      2650
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Les deux garçons ont disparu dans la forêt.",
+   "en": "The two boys disappeared into the forest.",
+   "para": 2,
+   "glosses": [],
+   "words": [
+    [
+     "deux",
+     "two"
+    ],
+    [
+     "garçons",
+     "boys"
+    ],
+    [
+     "ont disparu",
+     "disappeared"
+    ],
+    [
+     "forêt",
+     "forest"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s018_fr.mp3",
+    "en": "audio/s018_en.mp3",
+    "wd": "audio/s018_wd.mp3"
+   },
+   "ms": {
+    "fr": 3090,
+    "en": 3000,
+    "wd": 11610
+   },
+   "bank": {
+    "fr": [
+     501590,
+     3090
+    ],
+    "en": [
+     505080,
+     3000
+    ],
+    "wd": [
+     508480,
+     11610
+    ],
+    "wp": [
+     [
+      508480,
+      2020
+     ],
+     [
+      510900,
+      2410
+     ],
+     [
+      513710,
+      2740
+     ],
+     [
+      516850,
+      2390
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Au début, tout était facile.",
+   "en": "At first, their journey was easy.",
+   "para": 3,
+   "glosses": [],
+   "words": [
+    [
+     "Au début",
+     "at first"
+    ],
+    [
+     "tout",
+     "everything"
+    ],
+    [
+     "facile",
+     "easy"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s019_fr.mp3",
+    "en": "audio/s019_en.mp3",
+    "wd": "audio/s019_wd.mp3"
+   },
+   "ms": {
+    "fr": 2800,
+    "en": 2910,
+    "wd": 8890
+   },
+   "bank": {
+    "fr": [
+     520490,
+     2800
+    ],
+    "en": [
+     523690,
+     2910
+    ],
+    "wd": [
+     527000,
+     8890
+    ],
+    "wp": [
+     [
+      527000,
+      2590
+     ],
+     [
+      529990,
+      2210
+     ],
+     [
+      532600,
+      2440
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Sous un groupe d'arbres, ils ont trouvé plusieurs branches sèches, et ils ont commencé à les ramasser.",
+   "en": "Beneath a group of trees, they found several dry branches and began collecting them.",
+   "para": 3,
+   "glosses": [],
+   "words": [
+    [
+     "Sous",
+     "under"
+    ],
+    [
+     "groupe",
+     "group"
+    ],
+    [
+     "arbres",
+     "trees"
+    ],
+    [
+     "ont trouvé",
+     "found"
+    ],
+    [
+     "plusieurs",
+     "several"
+    ],
+    [
+     "branches",
+     "branches"
+    ],
+    [
+     "sèches",
+     "dry"
+    ],
+    [
+     "ont commencé",
+     "began"
+    ],
+    [
+     "les",
+     "them"
+    ],
+    [
+     "ramasser",
+     "to collect"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s020_fr.mp3",
+    "en": "audio/s020_en.mp3",
+    "wd": "audio/s020_wd.mp3"
+   },
+   "ms": {
+    "fr": 6300,
+    "en": 5180,
+    "wd": 28320
+   },
+   "bank": {
+    "fr": [
+     536290,
+     6300
+    ],
+    "en": [
+     542990,
+     5180
+    ],
+    "wd": [
+     548570,
+     28320
+    ],
+    "wp": [
+     [
+      548570,
+      2210
+     ],
+     [
+      551180,
+      2100
+     ],
+     [
+      553680,
+      2360
+     ],
+     [
+      556440,
+      2410
+     ],
+     [
+      559250,
+      2520
+     ],
+     [
+      562170,
+      2600
+     ],
+     [
+      565170,
+      2370
+     ],
+     [
+      567940,
+      2530
+     ],
+     [
+      570870,
+      2000
+     ],
+     [
+      573270,
+      2770
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Mais le vent est devenu plus fort. La neige a recommencé à tomber.",
+   "en": "But the wind became stronger. Snow started falling again.",
+   "para": 3,
+   "glosses": [],
+   "words": [
+    [
+     "vent",
+     "wind"
+    ],
+    [
+     "est devenu",
+     "became"
+    ],
+    [
+     "plus fort",
+     "stronger"
+    ],
+    [
+     "neige",
+     "snow"
+    ],
+    [
+     "a recommencé",
+     "started again"
+    ],
+    [
+     "tomber",
+     "to fall"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s021_fr.mp3",
+    "en": "audio/s021_en.mp3",
+    "wd": "audio/s021_wd.mp3"
+   },
+   "ms": {
+    "fr": 5430,
+    "en": 4260,
+    "wd": 17800
+   },
+   "bank": {
+    "fr": [
+     577290,
+     5430
+    ],
+    "en": [
+     583120,
+     4260
+    ],
+    "wd": [
+     587780,
+     17800
+    ],
+    "wp": [
+     [
+      587780,
+      2110
+     ],
+     [
+      590290,
+      2510
+     ],
+     [
+      593200,
+      2690
+     ],
+     [
+      596290,
+      2309
+     ],
+     [
+      599000,
+      2960
+     ],
+     [
+      602360,
+      2370
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "« Il faut rentrer », a dit Gor. Arsen a hoché la tête.",
+   "en": "\"We should go back,\" Gor said. Arsen nodded.",
+   "para": 3,
+   "glosses": [],
+   "words": [
+    [
+     "Il faut",
+     "we must"
+    ],
+    [
+     "rentrer",
+     "go back"
+    ],
+    [
+     "a dit",
+     "said"
+    ],
+    [
+     "a hoché la tête",
+     "nodded"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s022_fr.mp3",
+    "en": "audio/s022_en.mp3",
+    "wd": "audio/s022_wd.mp3"
+   },
+   "ms": {
+    "fr": 5200,
+    "en": 3410,
+    "wd": 12260
+   },
+   "bank": {
+    "fr": [
+     605980,
+     5200
+    ],
+    "en": [
+     611580,
+     3410
+    ],
+    "wd": [
+     615390,
+     12260
+    ],
+    "wp": [
+     [
+      615390,
+      2400
+     ],
+     [
+      618190,
+      2700
+     ],
+     [
+      621290,
+      2220
+     ],
+     [
+      623910,
+      2890
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Ils ont pris ce qu'ils pouvaient porter, et ils ont repris le chemin du retour.",
+   "en": "They gathered what they could carry and began walking back.",
+   "para": 3,
+   "glosses": [],
+   "words": [
+    [
+     "ont pris",
+     "took"
+    ],
+    [
+     "ce qu'",
+     "what"
+    ],
+    [
+     "pouvaient",
+     "could"
+    ],
+    [
+     "porter",
+     "to carry"
+    ],
+    [
+     "ont repris",
+     "set off again"
+    ],
+    [
+     "chemin",
+     "way"
+    ],
+    [
+     "retour",
+     "back"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s023_fr.mp3",
+    "en": "audio/s023_en.mp3",
+    "wd": "audio/s023_wd.mp3"
+   },
+   "ms": {
+    "fr": 4960,
+    "en": 3570,
+    "wd": 19780
+   },
+   "bank": {
+    "fr": [
+     628050,
+     4960
+    ],
+    "en": [
+     633410,
+     3570
+    ],
+    "wd": [
+     637380,
+     19780
+    ],
+    "wp": [
+     [
+      637380,
+      2170
+     ],
+     [
+      639950,
+      2230
+     ],
+     [
+      642580,
+      2150
+     ],
+     [
+      645130,
+      2590
+     ],
+     [
+      648120,
+      2750
+     ],
+     [
+      651270,
+      2240
+     ],
+     [
+      653910,
+      2400
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Malheureusement, la neige tombait si fort qu'ils reconnaissaient à peine les lieux.",
+   "en": "Unfortunately, the snow was so heavy that they could barely recognise their surroundings.",
+   "para": 3,
+   "glosses": [],
+   "words": [
+    [
+     "Malheureusement",
+     "unfortunately"
+    ],
+    [
+     "neige",
+     "snow"
+    ],
+    [
+     "tombait",
+     "was falling"
+    ],
+    [
+     "si fort",
+     "so hard"
+    ],
+    [
+     "reconnaissaient",
+     "recognised"
+    ],
+    [
+     "à peine",
+     "barely"
+    ],
+    [
+     "lieux",
+     "places"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s024_fr.mp3",
+    "en": "audio/s024_en.mp3",
+    "wd": "audio/s024_wd.mp3"
+   },
+   "ms": {
+    "fr": 4770,
+    "en": 5300,
+    "wd": 21550
+   },
+   "bank": {
+    "fr": [
+     657560,
+     4770
+    ],
+    "en": [
+     662730,
+     5300
+    ],
+    "wd": [
+     668430,
+     21550
+    ],
+    "wp": [
+     [
+      668430,
+      3010
+     ],
+     [
+      671840,
+      2309
+     ],
+     [
+      674550,
+      2550
+     ],
+     [
+      677500,
+      2840
+     ],
+     [
+      680740,
+      2930
+     ],
+     [
+      684070,
+      2360
+     ],
+     [
+      686830,
+      2300
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Ils ont essayé de suivre leurs traces, mais le vent les effaçait très vite.",
+   "en": "They tried to follow their footprints, but the wind was quickly covering them.",
+   "para": 3,
+   "glosses": [],
+   "words": [
+    [
+     "ont essayé",
+     "tried"
+    ],
+    [
+     "suivre",
+     "to follow"
+    ],
+    [
+     "leurs",
+     "their"
+    ],
+    [
+     "traces",
+     "tracks"
+    ],
+    [
+     "vent",
+     "wind"
+    ],
+    [
+     "les",
+     "them"
+    ],
+    [
+     "effaçait",
+     "was erasing"
+    ],
+    [
+     "vite",
+     "quickly"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s025_fr.mp3",
+    "en": "audio/s025_en.mp3",
+    "wd": "audio/s025_wd.mp3"
+   },
+   "ms": {
+    "fr": 4950,
+    "en": 4290,
+    "wd": 22440
+   },
+   "bank": {
+    "fr": [
+     690380,
+     4950
+    ],
+    "en": [
+     695730,
+     4290
+    ],
+    "wd": [
+     700420,
+     22440
+    ],
+    "wp": [
+     [
+      700420,
+      2470
+     ],
+     [
+      703290,
+      2470
+     ],
+     [
+      706160,
+      2180
+     ],
+     [
+      708740,
+      2620
+     ],
+     [
+      711760,
+      2110
+     ],
+     [
+      714270,
+      2000
+     ],
+     [
+      716670,
+      2680
+     ],
+     [
+      719750,
+      2260
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Au bout d'un moment, Gor s'est arrêté.",
+   "en": "After some time, Gor stopped.",
+   "para": 4,
+   "glosses": [],
+   "words": [
+    [
+     "Au bout d'un moment",
+     "after a while"
+    ],
+    [
+     "s'est arrêté",
+     "stopped"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s026_fr.mp3",
+    "en": "audio/s026_en.mp3",
+    "wd": "audio/s026_wd.mp3"
+   },
+   "ms": {
+    "fr": 3060,
+    "en": 2540,
+    "wd": 7090
+   },
+   "bank": {
+    "fr": [
+     723260,
+     3060
+    ],
+    "en": [
+     726720,
+     2540
+    ],
+    "wd": [
+     729660,
+     7090
+    ],
+    "wp": [
+     [
+      729660,
+      3120
+     ],
+     [
+      733180,
+      2720
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "« Arsen, je crois qu'on est allés trop loin vers le nord. » « Tu es sûr ? »",
+   "en": "\"Arsen, I think we've gone too far north.\" \"Are you sure?\"",
+   "para": 4,
+   "glosses": [],
+   "words": [
+    [
+     "crois",
+     "think"
+    ],
+    [
+     "est allés",
+     "have gone"
+    ],
+    [
+     "trop",
+     "too"
+    ],
+    [
+     "loin",
+     "far"
+    ],
+    [
+     "vers",
+     "towards"
+    ],
+    [
+     "nord",
+     "north"
+    ],
+    [
+     "sûr",
+     "sure"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s027_fr.mp3",
+    "en": "audio/s027_en.mp3",
+    "wd": "audio/s027_wd.mp3"
+   },
+   "ms": {
+    "fr": 5900,
+    "en": 4250,
+    "wd": 19170
+   },
+   "bank": {
+    "fr": [
+     737150,
+     5900
+    ],
+    "en": [
+     743450,
+     4250
+    ],
+    "wd": [
+     748100,
+     19170
+    ],
+    "wp": [
+     [
+      748100,
+      2190
+     ],
+     [
+      750690,
+      2510
+     ],
+     [
+      753600,
+      2030
+     ],
+     [
+      756030,
+      2240
+     ],
+     [
+      758670,
+      2340
+     ],
+     [
+      761410,
+      2309
+     ],
+     [
+      764120,
+      2300
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "« Regarde ce rocher. On est déjà passés devant, mais de l'autre côté. »",
+   "en": "\"Look at that rock. We passed it before, but from the other side.\"",
+   "para": 4,
+   "glosses": [],
+   "words": [
+    [
+     "Regarde",
+     "look at"
+    ],
+    [
+     "ce",
+     "this"
+    ],
+    [
+     "rocher",
+     "rock"
+    ],
+    [
+     "est",
+     "have"
+    ],
+    [
+     "déjà",
+     "already"
+    ],
+    [
+     "passés",
+     "passed"
+    ],
+    [
+     "devant",
+     "in front of it"
+    ],
+    [
+     "autre",
+     "other"
+    ],
+    [
+     "côté",
+     "side"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s028_fr.mp3",
+    "en": "audio/s028_en.mp3",
+    "wd": "audio/s028_wd.mp3"
+   },
+   "ms": {
+    "fr": 5770,
+    "en": 4570,
+    "wd": 24700
+   },
+   "bank": {
+    "fr": [
+     767670,
+     5770
+    ],
+    "en": [
+     773840,
+     4570
+    ],
+    "wd": [
+     778810,
+     24700
+    ],
+    "wp": [
+     [
+      778810,
+      2520
+     ],
+     [
+      781730,
+      2120
+     ],
+     [
+      784250,
+      2320
+     ],
+     [
+      786970,
+      1990
+     ],
+     [
+      789360,
+      2320
+     ],
+     [
+      792080,
+      2370
+     ],
+     [
+      794850,
+      2560
+     ],
+     [
+      797810,
+      2160
+     ],
+     [
+      800370,
+      2290
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Arsen a observé les environs. Il a compris que Gor avait raison.",
+   "en": "Arsen examined the area. He realised that Gor was right.",
+   "para": 4,
+   "glosses": [],
+   "words": [
+    [
+     "a observé",
+     "looked at"
+    ],
+    [
+     "environs",
+     "surroundings"
+    ],
+    [
+     "a compris",
+     "understood"
+    ],
+    [
+     "avait raison",
+     "was right"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s029_fr.mp3",
+    "en": "audio/s029_en.mp3",
+    "wd": "audio/s029_wd.mp3"
+   },
+   "ms": {
+    "fr": 5480,
+    "en": 4220,
+    "wd": 12710
+   },
+   "bank": {
+    "fr": [
+     803910,
+     5480
+    ],
+    "en": [
+     809790,
+     4220
+    ],
+    "wd": [
+     814410,
+     12710
+    ],
+    "wp": [
+     [
+      814410,
+      2550
+     ],
+     [
+      817360,
+      2720
+     ],
+     [
+      820480,
+      2680
+     ],
+     [
+      823560,
+      2710
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Ils avaient perdu leur direction.",
+   "en": "They had lost their direction.",
+   "para": 4,
+   "glosses": [],
+   "words": [
+    [
+     "avaient perdu",
+     "had lost"
+    ],
+    [
+     "leur",
+     "their"
+    ],
+    [
+     "direction",
+     "direction"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s030_fr.mp3",
+    "en": "audio/s030_en.mp3",
+    "wd": "audio/s030_wd.mp3"
+   },
+   "ms": {
+    "fr": 2510,
+    "en": 2190,
+    "wd": 9140
+   },
+   "bank": {
+    "fr": [
+     827520,
+     2510
+    ],
+    "en": [
+     830430,
+     2190
+    ],
+    "wd": [
+     833020,
+     9140
+    ],
+    "wp": [
+     [
+      833020,
+      2750
+     ],
+     [
+      836170,
+      2180
+     ],
+     [
+      838750,
+      2560
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Les deux garçons ont cherché un abri sous un groupe d'arbres.",
+   "en": "The two boys looked for shelter beneath a group of trees.",
+   "para": 4,
+   "glosses": [],
+   "words": [
+    [
+     "deux",
+     "two"
+    ],
+    [
+     "garçons",
+     "boys"
+    ],
+    [
+     "ont cherché",
+     "looked for"
+    ],
+    [
+     "abri",
+     "shelter"
+    ],
+    [
+     "sous",
+     "under"
+    ],
+    [
+     "groupe",
+     "group"
+    ],
+    [
+     "arbres",
+     "trees"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s031_fr.mp3",
+    "en": "audio/s031_en.mp3",
+    "wd": "audio/s031_wd.mp3"
+   },
+   "ms": {
+    "fr": 3940,
+    "en": 3670,
+    "wd": 19350
+   },
+   "bank": {
+    "fr": [
+     842560,
+     3940
+    ],
+    "en": [
+     846900,
+     3670
+    ],
+    "wd": [
+     850970,
+     19350
+    ],
+    "wp": [
+     [
+      850970,
+      2020
+     ],
+     [
+      853390,
+      2410
+     ],
+     [
+      856200,
+      2580
+     ],
+     [
+      859180,
+      2420
+     ],
+     [
+      862000,
+      2210
+     ],
+     [
+      864610,
+      2100
+     ],
+     [
+      867110,
+      2360
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "La neige tombait fort. Continuer sans savoir où aller, c'était trop dangereux.",
+   "en": "The snow was falling heavily, and going on without knowing where they were going would be dangerous.",
+   "para": 4,
+   "glosses": [],
+   "words": [
+    [
+     "neige",
+     "snow"
+    ],
+    [
+     "tombait",
+     "was falling"
+    ],
+    [
+     "fort",
+     "hard"
+    ],
+    [
+     "Continuer",
+     "to go on"
+    ],
+    [
+     "sans",
+     "without"
+    ],
+    [
+     "savoir",
+     "knowing"
+    ],
+    [
+     "où",
+     "where"
+    ],
+    [
+     "aller",
+     "to go"
+    ],
+    [
+     "trop",
+     "too"
+    ],
+    [
+     "dangereux",
+     "dangerous"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s032_fr.mp3",
+    "en": "audio/s032_en.mp3",
+    "wd": "audio/s032_wd.mp3"
+   },
+   "ms": {
+    "fr": 6340,
+    "en": 5430,
+    "wd": 27950
+   },
+   "bank": {
+    "fr": [
+     870720,
+     6340
+    ],
+    "en": [
+     877460,
+     5430
+    ],
+    "wd": [
+     883290,
+     27950
+    ],
+    "wp": [
+     [
+      883290,
+      2309
+     ],
+     [
+      886000,
+      2550
+     ],
+     [
+      888950,
+      2280
+     ],
+     [
+      891630,
+      2760
+     ],
+     [
+      894790,
+      2190
+     ],
+     [
+      897380,
+      2570
+     ],
+     [
+      900350,
+      1940
+     ],
+     [
+      902690,
+      2180
+     ],
+     [
+      905270,
+      2030
+     ],
+     [
+      907700,
+      2690
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Pendant ce temps, Mika et Levon commençaient à s'inquiéter.",
+   "en": "Meanwhile, Mika and Levon were becoming worried.",
+   "para": 5,
+   "glosses": [],
+   "words": [
+    [
+     "Pendant ce temps",
+     "meanwhile"
+    ],
+    [
+     "commençaient",
+     "were beginning"
+    ],
+    [
+     "s'inquiéter",
+     "to worry"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s033_fr.mp3",
+    "en": "audio/s033_en.mp3",
+    "wd": "audio/s033_wd.mp3"
+   },
+   "ms": {
+    "fr": 4140,
+    "en": 3560,
+    "wd": 9690
+   },
+   "bank": {
+    "fr": [
+     911640,
+     4140
+    ],
+    "en": [
+     916180,
+     3560
+    ],
+    "wd": [
+     920140,
+     9690
+    ],
+    "wp": [
+     [
+      920140,
+      2680
+     ],
+     [
+      923220,
+      2650
+     ],
+     [
+      926270,
+      2710
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "« Ils devraient être revenus maintenant », a dit Levon.",
+   "en": "\"They should have returned by now,\" Levon said.",
+   "para": 5,
+   "glosses": [],
+   "words": [
+    [
+     "devraient",
+     "should"
+    ],
+    [
+     "être revenus",
+     "have come back"
+    ],
+    [
+     "maintenant",
+     "by now"
+    ],
+    [
+     "a dit",
+     "said"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s034_fr.mp3",
+    "en": "audio/s034_en.mp3",
+    "wd": "audio/s034_wd.mp3"
+   },
+   "ms": {
+    "fr": 3590,
+    "en": 2900,
+    "wd": 11900
+   },
+   "bank": {
+    "fr": [
+     930230,
+     3590
+    ],
+    "en": [
+     934220,
+     2900
+    ],
+    "wd": [
+     937520,
+     11900
+    ],
+    "wp": [
+     [
+      937520,
+      2230
+     ],
+     [
+      940150,
+      2950
+     ],
+     [
+      943500,
+      2450
+     ],
+     [
+      946350,
+      2220
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Mika a regardé le ciel. « Le temps les a peut-être ralentis. »",
+   "en": "Mika checked the sky. \"Perhaps the weather slowed them down.\"",
+   "para": 5,
+   "glosses": [],
+   "words": [
+    [
+     "a regardé",
+     "looked at"
+    ],
+    [
+     "ciel",
+     "sky"
+    ],
+    [
+     "temps",
+     "weather"
+    ],
+    [
+     "les",
+     "them"
+    ],
+    [
+     "peut-être",
+     "perhaps"
+    ],
+    [
+     "ralentis",
+     "slowed down"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s035_fr.mp3",
+    "en": "audio/s035_en.mp3",
+    "wd": "audio/s035_wd.mp3"
+   },
+   "ms": {
+    "fr": 5340,
+    "en": 3800,
+    "wd": 17440
+   },
+   "bank": {
+    "fr": [
+     949820,
+     5340
+    ],
+    "en": [
+     955560,
+     3800
+    ],
+    "wd": [
+     959760,
+     17440
+    ],
+    "wp": [
+     [
+      959760,
+      2550
+     ],
+     [
+      962710,
+      2320
+     ],
+     [
+      965430,
+      2100
+     ],
+     [
+      967930,
+      2000
+     ],
+     [
+      970330,
+      2650
+     ],
+     [
+      973380,
+      2970
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "« Et s'il leur est arrivé quelque chose ? »",
+   "en": "\"What if something happened?\"",
+   "para": 5,
+   "glosses": [],
+   "words": [
+    [
+     "s'",
+     "if"
+    ],
+    [
+     "leur",
+     "to them"
+    ],
+    [
+     "est arrivé",
+     "happened"
+    ],
+    [
+     "quelque chose",
+     "something"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s036_fr.mp3",
+    "en": "audio/s036_en.mp3",
+    "wd": "audio/s036_wd.mp3"
+   },
+   "ms": {
+    "fr": 2730,
+    "en": 1810,
+    "wd": 11540
+   },
+   "bank": {
+    "fr": [
+     977600,
+     2730
+    ],
+    "en": [
+     980730,
+     1810
+    ],
+    "wd": [
+     982940,
+     11540
+    ],
+    "wp": [
+     [
+      982940,
+      2090
+     ],
+     [
+      985430,
+      2200
+     ],
+     [
+      988030,
+      2500
+     ],
+     [
+      990930,
+      2700
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Mika a regardé vers la forêt. « On attend encore un peu. »",
+   "en": "Mika looked toward the forest. \"We'll wait a little longer.\"",
+   "para": 5,
+   "glosses": [],
+   "words": [
+    [
+     "a regardé",
+     "looked"
+    ],
+    [
+     "vers",
+     "towards"
+    ],
+    [
+     "forêt",
+     "forest"
+    ],
+    [
+     "attend",
+     "wait"
+    ],
+    [
+     "encore",
+     "still"
+    ],
+    [
+     "un peu",
+     "a little"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s037_fr.mp3",
+    "en": "audio/s037_en.mp3",
+    "wd": "audio/s037_wd.mp3"
+   },
+   "ms": {
+    "fr": 4790,
+    "en": 3850,
+    "wd": 16920
+   },
+   "bank": {
+    "fr": [
+     994880,
+     4790
+    ],
+    "en": [
+     1000070,
+     3850
+    ],
+    "wd": [
+     1004320,
+     16920
+    ],
+    "wp": [
+     [
+      1004320,
+      2460
+     ],
+     [
+      1007180,
+      2340
+     ],
+     [
+      1009920,
+      2390
+     ],
+     [
+      1012710,
+      2160
+     ],
+     [
+      1015270,
+      2440
+     ],
+     [
+      1018110,
+      2280
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Mais quand le soir est arrivé, sa confiance a commencé à disparaître.",
+   "en": "But as the evening came, his confidence began to disappear.",
+   "para": 5,
+   "glosses": [],
+   "words": [
+    [
+     "quand",
+     "when"
+    ],
+    [
+     "soir",
+     "evening"
+    ],
+    [
+     "est arrivé",
+     "came"
+    ],
+    [
+     "sa",
+     "his"
+    ],
+    [
+     "confiance",
+     "confidence"
+    ],
+    [
+     "a commencé",
+     "began"
+    ],
+    [
+     "disparaître",
+     "to disappear"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s038_fr.mp3",
+    "en": "audio/s038_en.mp3",
+    "wd": "audio/s038_wd.mp3"
+   },
+   "ms": {
+    "fr": 4820,
+    "en": 3990,
+    "wd": 20900
+   },
+   "bank": {
+    "fr": [
+     1021640,
+     4820
+    ],
+    "en": [
+     1026859,
+     3990
+    ],
+    "wd": [
+     1031250,
+     20900
+    ],
+    "wp": [
+     [
+      1031250,
+      2020
+     ],
+     [
+      1033670,
+      2440
+     ],
+     [
+      1036510,
+      2440
+     ],
+     [
+      1039350,
+      2200
+     ],
+     [
+      1041950,
+      2960
+     ],
+     [
+      1045310,
+      2640
+     ],
+     [
+      1048350,
+      2950
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Il a préparé le reste du bois, et il a vérifié que l'entrée était dégagée.",
+   "en": "He prepared the remaining firewood and made sure the entrance was clear.",
+   "para": 5,
+   "glosses": [],
+   "words": [
+    [
+     "a préparé",
+     "prepared"
+    ],
+    [
+     "reste",
+     "rest"
+    ],
+    [
+     "bois",
+     "wood"
+    ],
+    [
+     "a vérifié",
+     "checked"
+    ],
+    [
+     "entrée",
+     "entrance"
+    ],
+    [
+     "dégagée",
+     "clear"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s039_fr.mp3",
+    "en": "audio/s039_en.mp3",
+    "wd": "audio/s039_wd.mp3"
+   },
+   "ms": {
+    "fr": 5090,
+    "en": 4260,
+    "wd": 17370
+   },
+   "bank": {
+    "fr": [
+     1052550,
+     5090
+    ],
+    "en": [
+     1058040,
+     4260
+    ],
+    "wd": [
+     1062700,
+     17370
+    ],
+    "wp": [
+     [
+      1062700,
+      2610
+     ],
+     [
+      1065710,
+      2400
+     ],
+     [
+      1068510,
+      2150
+     ],
+     [
+      1071060,
+      2540
+     ],
+     [
+      1074000,
+      2450
+     ],
+     [
+      1076850,
+      2370
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Levon était assis près du feu, les yeux dans le noir.",
+   "en": "Levon sat beside the fire, staring at the darkness.",
+   "para": 5,
+   "glosses": [],
+   "words": [
+    [
+     "assis",
+     "sitting"
+    ],
+    [
+     "près",
+     "near"
+    ],
+    [
+     "feu",
+     "fire"
+    ],
+    [
+     "yeux",
+     "eyes"
+    ],
+    [
+     "noir",
+     "dark"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s040_fr.mp3",
+    "en": "audio/s040_en.mp3",
+    "wd": "audio/s040_wd.mp3"
+   },
+   "ms": {
+    "fr": 4070,
+    "en": 3970,
+    "wd": 13530
+   },
+   "bank": {
+    "fr": [
+     1080470,
+     4070
+    ],
+    "en": [
+     1084940,
+     3970
+    ],
+    "wd": [
+     1089310,
+     13530
+    ],
+    "wp": [
+     [
+      1089310,
+      2230
+     ],
+     [
+      1091940,
+      2200
+     ],
+     [
+      1094540,
+      2170
+     ],
+     [
+      1097110,
+      2110
+     ],
+     [
+      1099620,
+      2370
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "« On devrait aller les chercher. »",
+   "en": "\"We should go looking for them.\"",
+   "para": 5,
+   "glosses": [],
+   "words": [
+    [
+     "devrait",
+     "should"
+    ],
+    [
+     "aller",
+     "go"
+    ],
+    [
+     "les",
+     "them"
+    ],
+    [
+     "chercher",
+     "to look for"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s041_fr.mp3",
+    "en": "audio/s041_en.mp3",
+    "wd": "audio/s041_wd.mp3"
+   },
+   "ms": {
+    "fr": 2250,
+    "en": 2080,
+    "wd": 11050
+   },
+   "bank": {
+    "fr": [
+     1103240,
+     2250
+    ],
+    "en": [
+     1105890,
+     2080
+    ],
+    "wd": [
+     1108370,
+     11050
+    ],
+    "wp": [
+     [
+      1108370,
+      2280
+     ],
+     [
+      1111050,
+      2100
+     ],
+     [
+      1113550,
+      2000
+     ],
+     [
+      1115950,
+      2620
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "« On ne peut pas tous disparaître dans la forêt. »",
+   "en": "\"We can't all disappear into the forest.\"",
+   "para": 5,
+   "glosses": [],
+   "words": [
+    [
+     "peut",
+     "can"
+    ],
+    [
+     "pas",
+     "not"
+    ],
+    [
+     "tous",
+     "all"
+    ],
+    [
+     "disparaître",
+     "disappear"
+    ],
+    [
+     "forêt",
+     "forest"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s042_fr.mp3",
+    "en": "audio/s042_en.mp3",
+    "wd": "audio/s042_wd.mp3"
+   },
+   "ms": {
+    "fr": 3150,
+    "en": 2890,
+    "wd": 13930
+   },
+   "bank": {
+    "fr": [
+     1119820,
+     3150
+    ],
+    "en": [
+     1123370,
+     2890
+    ],
+    "wd": [
+     1126660,
+     13930
+    ],
+    "wp": [
+     [
+      1126660,
+      2070
+     ],
+     [
+      1129130,
+      2030
+     ],
+     [
+      1131560,
+      2170
+     ],
+     [
+      1134130,
+      2820
+     ],
+     [
+      1137350,
+      2390
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "« Mais ce sont nos amis ! »",
+   "en": "\"But they're our friends!\"",
+   "para": 5,
+   "glosses": [],
+   "words": [
+    [
+     "ce sont",
+     "they are"
+    ],
+    [
+     "nos",
+     "our"
+    ],
+    [
+     "amis",
+     "friends"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s043_fr.mp3",
+    "en": "audio/s043_en.mp3",
+    "wd": "audio/s043_wd.mp3"
+   },
+   "ms": {
+    "fr": 2050,
+    "en": 1780,
+    "wd": 8470
+   },
+   "bank": {
+    "fr": [
+     1140990,
+     2050
+    ],
+    "en": [
+     1143440,
+     1780
+    ],
+    "wd": [
+     1145620,
+     8470
+    ],
+    "wp": [
+     [
+      1145620,
+      2460
+     ],
+     [
+      1148480,
+      2090
+     ],
+     [
+      1150970,
+      2270
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "« Je sais. Et c'est pour ça qu'il faut bien réfléchir. »",
+   "en": "\"I know. And that's why we need to think carefully.\"",
+   "para": 5,
+   "glosses": [],
+   "words": [
+    [
+     "sais",
+     "know"
+    ],
+    [
+     "c'est pour ça",
+     "that's why"
+    ],
+    [
+     "il faut",
+     "we must"
+    ],
+    [
+     "bien",
+     "carefully"
+    ],
+    [
+     "réfléchir",
+     "to think"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s044_fr.mp3",
+    "en": "audio/s044_en.mp3",
+    "wd": "audio/s044_wd.mp3"
+   },
+   "ms": {
+    "fr": 4400,
+    "en": 3450,
+    "wd": 14670
+   },
+   "bank": {
+    "fr": [
+     1154490,
+     4400
+    ],
+    "en": [
+     1159290,
+     3450
+    ],
+    "wd": [
+     1163140,
+     14670
+    ],
+    "wp": [
+     [
+      1163140,
+      2100
+     ],
+     [
+      1165640,
+      2690
+     ],
+     [
+      1168730,
+      2400
+     ],
+     [
+      1171530,
+      2280
+     ],
+     [
+      1174210,
+      2750
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Pendant plusieurs minutes, ils n'ont rien dit.",
+   "en": "For several minutes, neither of them spoke.",
+   "para": 5,
+   "glosses": [],
+   "words": [
+    [
+     "Pendant",
+     "for"
+    ],
+    [
+     "plusieurs",
+     "several"
+    ],
+    [
+     "minutes",
+     "minutes"
+    ],
+    [
+     "n'ont rien dit",
+     "said nothing"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s045_fr.mp3",
+    "en": "audio/s045_en.mp3",
+    "wd": "audio/s045_wd.mp3"
+   },
+   "ms": {
+    "fr": 3130,
+    "en": 2950,
+    "wd": 12060
+   },
+   "bank": {
+    "fr": [
+     1178210,
+     3130
+    ],
+    "en": [
+     1181740,
+     2950
+    ],
+    "wd": [
+     1185090,
+     12060
+    ],
+    "wp": [
+     [
+      1185090,
+      2240
+     ],
+     [
+      1187730,
+      2520
+     ],
+     [
+      1190650,
+      2480
+     ],
+     [
+      1193530,
+      2770
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Puis Mika a pris une décision.",
+   "en": "Then Mika made a decision.",
+   "para": 5,
+   "glosses": [],
+   "words": [
+    [
+     "Puis",
+     "then"
+    ],
+    [
+     "a pris",
+     "made"
+    ],
+    [
+     "décision",
+     "decision"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s046_fr.mp3",
+    "en": "audio/s046_en.mp3",
+    "wd": "audio/s046_wd.mp3"
+   },
+   "ms": {
+    "fr": 2620,
+    "en": 2220,
+    "wd": 8660
+   },
+   "bank": {
+    "fr": [
+     1197550,
+     2620
+    ],
+    "en": [
+     1200570,
+     2220
+    ],
+    "wd": [
+     1203190,
+     8660
+    ],
+    "wp": [
+     [
+      1203190,
+      2110
+     ],
+     [
+      1205700,
+      2280
+     ],
+     [
+      1208380,
+      2620
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "« On va faire un petit feu près de l'entrée. S'ils voient la lumière, ils sauront où venir. »",
+   "en": "\"We'll make a small fire near the entrance. If they see the light, they'll know where to come.\"",
+   "para": 5,
+   "glosses": [],
+   "words": [
+    [
+     "va",
+     "are going to"
+    ],
+    [
+     "faire",
+     "make"
+    ],
+    [
+     "petit",
+     "small"
+    ],
+    [
+     "feu",
+     "fire"
+    ],
+    [
+     "près",
+     "near"
+    ],
+    [
+     "entrée",
+     "entrance"
+    ],
+    [
+     "voient",
+     "see"
+    ],
+    [
+     "lumière",
+     "light"
+    ],
+    [
+     "sauront",
+     "will know"
+    ],
+    [
+     "où",
+     "where"
+    ],
+    [
+     "venir",
+     "to come"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s047_fr.mp3",
+    "en": "audio/s047_en.mp3",
+    "wd": "audio/s047_wd.mp3"
+   },
+   "ms": {
+    "fr": 6650,
+    "en": 5340,
+    "wd": 29800
+   },
+   "bank": {
+    "fr": [
+     1212250,
+     6650
+    ],
+    "en": [
+     1219300,
+     5340
+    ],
+    "wd": [
+     1225040,
+     29800
+    ],
+    "wp": [
+     [
+      1225040,
+      2430
+     ],
+     [
+      1227870,
+      2220
+     ],
+     [
+      1230490,
+      2329
+     ],
+     [
+      1233220,
+      2170
+     ],
+     [
+      1235790,
+      2200
+     ],
+     [
+      1238390,
+      2450
+     ],
+     [
+      1241240,
+      2150
+     ],
+     [
+      1243790,
+      2329
+     ],
+     [
+      1246520,
+      2300
+     ],
+     [
+      1249220,
+      1940
+     ],
+     [
+      1251560,
+      2430
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Ils ont mis les dernières branches sèches sur le feu, et la lumière est devenue plus forte.",
+   "en": "They put the last dry branches on the fire, and the light grew stronger.",
+   "para": 5,
+   "glosses": [],
+   "words": [
+    [
+     "ont mis",
+     "put"
+    ],
+    [
+     "dernières",
+     "last"
+    ],
+    [
+     "branches",
+     "branches"
+    ],
+    [
+     "sèches",
+     "dry"
+    ],
+    [
+     "feu",
+     "fire"
+    ],
+    [
+     "lumière",
+     "light"
+    ],
+    [
+     "est devenue",
+     "became"
+    ],
+    [
+     "plus forte",
+     "stronger"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s048_fr.mp3",
+    "en": "audio/s048_en.mp3",
+    "wd": "audio/s048_wd.mp3"
+   },
+   "ms": {
+    "fr": 5810,
+    "en": 4430,
+    "wd": 22910
+   },
+   "bank": {
+    "fr": [
+     1255240,
+     5810
+    ],
+    "en": [
+     1261450,
+     4430
+    ],
+    "wd": [
+     1266280,
+     22910
+    ],
+    "wp": [
+     [
+      1266280,
+      2050
+     ],
+     [
+      1268730,
+      2580
+     ],
+     [
+      1271710,
+      2600
+     ],
+     [
+      1274710,
+      2370
+     ],
+     [
+      1277480,
+      2170
+     ],
+     [
+      1280050,
+      2329
+     ],
+     [
+      1282780,
+      2510
+     ],
+     [
+      1285690,
+      2650
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Les heures ont passé.",
+   "en": "Hours passed.",
+   "para": 6,
+   "glosses": [],
+   "words": [
+    [
+     "heures",
+     "hours"
+    ],
+    [
+     "ont passé",
+     "passed"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s049_fr.mp3",
+    "en": "audio/s049_en.mp3",
+    "wd": "audio/s049_wd.mp3"
+   },
+   "ms": {
+    "fr": 1940,
+    "en": 1680,
+    "wd": 6010
+   },
+   "bank": {
+    "fr": [
+     1289590,
+     1940
+    ],
+    "en": [
+     1291930,
+     1680
+    ],
+    "wd": [
+     1294010,
+     6010
+    ],
+    "wp": [
+     [
+      1294010,
+      2270
+     ],
+     [
+      1296680,
+      2490
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Enfin, ils ont entendu des pas. « Arsen ! » a crié Levon.",
+   "en": "Finally, they heard footsteps. \"Arsen!\" Levon shouted.",
+   "para": 6,
+   "glosses": [],
+   "words": [
+    [
+     "Enfin",
+     "finally"
+    ],
+    [
+     "ont entendu",
+     "heard"
+    ],
+    [
+     "pas",
+     "footsteps"
+    ],
+    [
+     "a crié",
+     "shouted"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s050_fr.mp3",
+    "en": "audio/s050_en.mp3",
+    "wd": "audio/s050_wd.mp3"
+   },
+   "ms": {
+    "fr": 4540,
+    "en": 4650,
+    "wd": 11650
+   },
+   "bank": {
+    "fr": [
+     1300420,
+     4540
+    ],
+    "en": [
+     1305360,
+     4650
+    ],
+    "wd": [
+     1310410,
+     11650
+    ],
+    "wp": [
+     [
+      1310410,
+      2360
+     ],
+     [
+      1313170,
+      2480
+     ],
+     [
+      1316050,
+      2309
+     ],
+     [
+      1318760,
+      2450
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Deux silhouettes sombres sont apparues dans la neige.",
+   "en": "Two dark figures appeared through the snow.",
+   "para": 6,
+   "glosses": [
+    {
+     "fr": "silhouettes",
+     "en": "dark figures"
+    }
+   ],
+   "words": [
+    [
+     "Deux",
+     "two"
+    ],
+    [
+     "silhouettes",
+     "figures"
+    ],
+    [
+     "sombres",
+     "dark"
+    ],
+    [
+     "sont apparues",
+     "appeared"
+    ],
+    [
+     "neige",
+     "snow"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s051_fr.mp3",
+    "en": "audio/s051_en.mp3",
+    "gl": "audio/s051_gl.mp3",
+    "wd": "audio/s051_wd.mp3"
+   },
+   "ms": {
+    "fr": 3400,
+    "en": 2750,
+    "gl": 4100,
+    "wd": 14450
+   },
+   "bank": {
+    "fr": [
+     1322460,
+     3400
+    ],
+    "en": [
+     1326260,
+     2750
+    ],
+    "gl": [
+     1329410,
+     4100
+    ],
+    "wd": [
+     1333910,
+     14450
+    ],
+    "wp": [
+     [
+      1333910,
+      2020
+     ],
+     [
+      1336330,
+      2710
+     ],
+     [
+      1339440,
+      2320
+     ],
+     [
+      1342160,
+      2640
+     ],
+     [
+      1345200,
+      2309
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Arsen et Gor avaient retrouvé le chemin.",
+   "en": "Arsen and Gor had found their way back.",
+   "para": 6,
+   "glosses": [],
+   "words": [
+    [
+     "avaient retrouvé",
+     "had found again"
+    ],
+    [
+     "chemin",
+     "way"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s052_fr.mp3",
+    "en": "audio/s052_en.mp3",
+    "wd": "audio/s052_wd.mp3"
+   },
+   "ms": {
+    "fr": 2940,
+    "en": 2760,
+    "wd": 6670
+   },
+   "bank": {
+    "fr": [
+     1348760,
+     2940
+    ],
+    "en": [
+     1352100,
+     2760
+    ],
+    "wd": [
+     1355260,
+     6670
+    ],
+    "wp": [
+     [
+      1355260,
+      3180
+     ],
+     [
+      1358840,
+      2240
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Ils étaient épuisés. Leurs vêtements étaient mouillés, et leurs visages pâles de froid.",
+   "en": "They were exhausted, their clothes were wet, and their faces were pale from the cold.",
+   "para": 6,
+   "glosses": [
+    {
+     "fr": "pâles",
+     "en": "pale"
+    }
+   ],
+   "words": [
+    [
+     "épuisés",
+     "exhausted"
+    ],
+    [
+     "Leurs",
+     "their"
+    ],
+    [
+     "vêtements",
+     "clothes"
+    ],
+    [
+     "mouillés",
+     "wet"
+    ],
+    [
+     "visages",
+     "faces"
+    ],
+    [
+     "pâles",
+     "pale"
+    ],
+    [
+     "froid",
+     "cold"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s053_fr.mp3",
+    "en": "audio/s053_en.mp3",
+    "gl": "audio/s053_gl.mp3",
+    "wd": "audio/s053_wd.mp3"
+   },
+   "ms": {
+    "fr": 6220,
+    "en": 5190,
+    "gl": 2920,
+    "wd": 19520
+   },
+   "bank": {
+    "fr": [
+     1362330,
+     6220
+    ],
+    "en": [
+     1368950,
+     5190
+    ],
+    "gl": [
+     1374540,
+     2920
+    ],
+    "wd": [
+     1377860,
+     19520
+    ],
+    "wp": [
+     [
+      1377860,
+      2500
+     ],
+     [
+      1380760,
+      2110
+     ],
+     [
+      1383270,
+      2430
+     ],
+     [
+      1386100,
+      2140
+     ],
+     [
+      1388640,
+      2680
+     ],
+     [
+      1391720,
+      2200
+     ],
+     [
+      1394320,
+      2210
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Levon a couru vers eux. « Qu'est-ce qui s'est passé ? On croyait que vous étiez perdus ! »",
+   "en": "Levon ran toward them. \"What happened? We thought you were lost!\"",
+   "para": 6,
+   "glosses": [],
+   "words": [
+    [
+     "a couru",
+     "ran"
+    ],
+    [
+     "vers",
+     "towards"
+    ],
+    [
+     "eux",
+     "them"
+    ],
+    [
+     "Qu'est-ce qui s'est passé",
+     "what happened"
+    ],
+    [
+     "croyait",
+     "thought"
+    ],
+    [
+     "étiez",
+     "were"
+    ],
+    [
+     "perdus",
+     "lost"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s054_fr.mp3",
+    "en": "audio/s054_en.mp3",
+    "wd": "audio/s054_wd.mp3"
+   },
+   "ms": {
+    "fr": 7200,
+    "en": 4250,
+    "wd": 19670
+   },
+   "bank": {
+    "fr": [
+     1397780,
+     7200
+    ],
+    "en": [
+     1405380,
+     4250
+    ],
+    "wd": [
+     1410030,
+     19670
+    ],
+    "wp": [
+     [
+      1410030,
+      2340
+     ],
+     [
+      1412770,
+      2340
+     ],
+     [
+      1415510,
+      1880
+     ],
+     [
+      1417790,
+      3120
+     ],
+     [
+      1421310,
+      2270
+     ],
+     [
+      1423980,
+      2120
+     ],
+     [
+      1426500,
+      2350
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "« On l'a presque été », a avoué Gor.",
+   "en": "\"We almost were,\" Gor admitted.",
+   "para": 6,
+   "glosses": [],
+   "words": [
+    [
+     "presque",
+     "almost"
+    ],
+    [
+     "été",
+     "been"
+    ],
+    [
+     "a avoué",
+     "admitted"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s055_fr.mp3",
+    "en": "audio/s055_en.mp3",
+    "wd": "audio/s055_wd.mp3"
+   },
+   "ms": {
+    "fr": 3070,
+    "en": 2610,
+    "wd": 8810
+   },
+   "bank": {
+    "fr": [
+     1430100,
+     3070
+    ],
+    "en": [
+     1433570,
+     2610
+    ],
+    "wd": [
+     1436580,
+     8810
+    ],
+    "wp": [
+     [
+      1436580,
+      2400
+     ],
+     [
+      1439380,
+      2150
+     ],
+     [
+      1441930,
+      2610
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Arsen s'est assis près du feu. « Merci de l'avoir gardé allumé. »",
+   "en": "Arsen sat down by the fire. \"Thank you for keeping it burning.\"",
+   "para": 6,
+   "glosses": [],
+   "words": [
+    [
+     "s'est assis",
+     "sat down"
+    ],
+    [
+     "près",
+     "near"
+    ],
+    [
+     "feu",
+     "fire"
+    ],
+    [
+     "Merci",
+     "thank you"
+    ],
+    [
+     "l'avoir gardé",
+     "having kept it"
+    ],
+    [
+     "allumé",
+     "lit"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s056_fr.mp3",
+    "en": "audio/s056_en.mp3",
+    "wd": "audio/s056_wd.mp3"
+   },
+   "ms": {
+    "fr": 5280,
+    "en": 4190,
+    "wd": 17580
+   },
+   "bank": {
+    "fr": [
+     1445790,
+     5280
+    ],
+    "en": [
+     1451470,
+     4190
+    ],
+    "wd": [
+     1456060,
+     17580
+    ],
+    "wp": [
+     [
+      1456060,
+      2800
+     ],
+     [
+      1459260,
+      2200
+     ],
+     [
+      1461860,
+      2170
+     ],
+     [
+      1464430,
+      2390
+     ],
+     [
+      1467220,
+      3050
+     ],
+     [
+      1470670,
+      2120
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Mika leur a donné de l'eau chaude, et il les a aidés à enlever leurs vêtements mouillés.",
+   "en": "Mika gave them warm water and helped them take off their wet clothes.",
+   "para": 6,
+   "glosses": [],
+   "words": [
+    [
+     "leur",
+     "to them"
+    ],
+    [
+     "a donné",
+     "gave"
+    ],
+    [
+     "eau",
+     "water"
+    ],
+    [
+     "chaude",
+     "warm"
+    ],
+    [
+     "les a aidés",
+     "helped them"
+    ],
+    [
+     "enlever",
+     "to take off"
+    ],
+    [
+     "leurs",
+     "their"
+    ],
+    [
+     "vêtements",
+     "clothes"
+    ],
+    [
+     "mouillés",
+     "wet"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s057_fr.mp3",
+    "en": "audio/s057_en.mp3",
+    "wd": "audio/s057_wd.mp3"
+   },
+   "ms": {
+    "fr": 5090,
+    "en": 4130,
+    "wd": 24770
+   },
+   "bank": {
+    "fr": [
+     1474040,
+     5090
+    ],
+    "en": [
+     1479530,
+     4130
+    ],
+    "wd": [
+     1484060,
+     24770
+    ],
+    "wp": [
+     [
+      1484060,
+      2200
+     ],
+     [
+      1486660,
+      2250
+     ],
+     [
+      1489310,
+      2000
+     ],
+     [
+      1491710,
+      2250
+     ],
+     [
+      1494360,
+      2720
+     ],
+     [
+      1497480,
+      2550
+     ],
+     [
+      1500430,
+      2180
+     ],
+     [
+      1503010,
+      2430
+     ],
+     [
+      1505840,
+      2140
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Cette nuit-là, personne ne s'est plaint du froid.",
+   "en": "That night, nobody complained about the cold.",
+   "para": 7,
+   "glosses": [],
+   "words": [
+    [
+     "nuit-là",
+     "that night"
+    ],
+    [
+     "personne",
+     "nobody"
+    ],
+    [
+     "s'est plaint",
+     "complained"
+    ],
+    [
+     "froid",
+     "cold"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s058_fr.mp3",
+    "en": "audio/s058_en.mp3",
+    "wd": "audio/s058_wd.mp3"
+   },
+   "ms": {
+    "fr": 3330,
+    "en": 3130,
+    "wd": 11640
+   },
+   "bank": {
+    "fr": [
+     1509230,
+     3330
+    ],
+    "en": [
+     1512960,
+     3130
+    ],
+    "wd": [
+     1516490,
+     11640
+    ],
+    "wp": [
+     [
+      1516490,
+      2400
+     ],
+     [
+      1519290,
+      2510
+     ],
+     [
+      1522200,
+      2470
+     ],
+     [
+      1525070,
+      2210
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Personne ne s'est disputé pour la nourriture.",
+   "en": "Nobody argued about food.",
+   "para": 7,
+   "glosses": [],
+   "words": [
+    [
+     "Personne",
+     "nobody"
+    ],
+    [
+     "s'est disputé",
+     "argued"
+    ],
+    [
+     "nourriture",
+     "food"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s059_fr.mp3",
+    "en": "audio/s059_en.mp3",
+    "wd": "audio/s059_wd.mp3"
+   },
+   "ms": {
+    "fr": 3220,
+    "en": 2430,
+    "wd": 9500
+   },
+   "bank": {
+    "fr": [
+     1528530,
+     3220
+    ],
+    "en": [
+     1532150,
+     2430
+    ],
+    "wd": [
+     1534980,
+     9500
+    ],
+    "wp": [
+     [
+      1534980,
+      2510
+     ],
+     [
+      1537890,
+      2830
+     ],
+     [
+      1541120,
+      2510
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Ils étaient simplement assis ensemble, heureux que tout le monde soit rentré sain et sauf.",
+   "en": "They simply sat together, grateful that everyone had come back safely.",
+   "para": 7,
+   "glosses": [],
+   "words": [
+    [
+     "simplement",
+     "simply"
+    ],
+    [
+     "assis",
+     "sitting"
+    ],
+    [
+     "ensemble",
+     "together"
+    ],
+    [
+     "heureux",
+     "happy"
+    ],
+    [
+     "tout le monde",
+     "everyone"
+    ],
+    [
+     "soit rentré",
+     "had come back"
+    ],
+    [
+     "sain et sauf",
+     "safe and sound"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s060_fr.mp3",
+    "en": "audio/s060_en.mp3",
+    "wd": "audio/s060_wd.mp3"
+   },
+   "ms": {
+    "fr": 5700,
+    "en": 4540,
+    "wd": 21740
+   },
+   "bank": {
+    "fr": [
+     1544880,
+     5700
+    ],
+    "en": [
+     1550980,
+     4540
+    ],
+    "wd": [
+     1555920,
+     21740
+    ],
+    "wp": [
+     [
+      1555920,
+      2590
+     ],
+     [
+      1558910,
+      2230
+     ],
+     [
+      1561540,
+      2560
+     ],
+     [
+      1564500,
+      2230
+     ],
+     [
+      1567130,
+      2640
+     ],
+     [
+      1570170,
+      2890
+     ],
+     [
+      1573460,
+      3350
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Arsen a regardé Mika. « Tu as pris la bonne décision. »",
+   "en": "Arsen looked at Mika. \"You made the right decision.\"",
+   "para": 7,
+   "glosses": [],
+   "words": [
+    [
+     "a regardé",
+     "looked at"
+    ],
+    [
+     "as pris",
+     "made"
+    ],
+    [
+     "bonne",
+     "right"
+    ],
+    [
+     "décision",
+     "decision"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s061_fr.mp3",
+    "en": "audio/s061_en.mp3",
+    "wd": "audio/s061_wd.mp3"
+   },
+   "ms": {
+    "fr": 4790,
+    "en": 3430,
+    "wd": 11540
+   },
+   "bank": {
+    "fr": [
+     1578060,
+     4790
+    ],
+    "en": [
+     1583250,
+     3430
+    ],
+    "wd": [
+     1587080,
+     11540
+    ],
+    "wp": [
+     [
+      1587080,
+      2550
+     ],
+     [
+      1590030,
+      2210
+     ],
+     [
+      1592640,
+      2110
+     ],
+     [
+      1595150,
+      2620
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Mika a souri. « On l'a tous prise. »",
+   "en": "Mika smiled. \"We all did.\"",
+   "para": 7,
+   "glosses": [],
+   "words": [
+    [
+     "a souri",
+     "smiled"
+    ],
+    [
+     "l'a tous prise",
+     "all made it"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s062_fr.mp3",
+    "en": "audio/s062_en.mp3",
+    "wd": "audio/s062_wd.mp3"
+   },
+   "ms": {
+    "fr": 4130,
+    "en": 2740,
+    "wd": 6630
+   },
+   "bank": {
+    "fr": [
+     1599020,
+     4130
+    ],
+    "en": [
+     1603550,
+     2740
+    ],
+    "wd": [
+     1606690,
+     6630
+    ],
+    "wp": [
+     [
+      1606690,
+      2470
+     ],
+     [
+      1609560,
+      2910
+     ]
+    ]
+   }
+  },
+  {
+   "fr": "Et pour la première fois, Arsen n'a pas eu l'impression de devoir tout savoir.",
+   "en": "And for the first time, Arsen didn't feel that he had to be the person with all the answers.",
+   "para": 7,
+   "glosses": [],
+   "words": [
+    [
+     "première",
+     "first"
+    ],
+    [
+     "fois",
+     "time"
+    ],
+    [
+     "n'a pas eu",
+     "did not have"
+    ],
+    [
+     "impression",
+     "feeling"
+    ],
+    [
+     "devoir",
+     "having to"
+    ],
+    [
+     "tout",
+     "everything"
+    ],
+    [
+     "savoir",
+     "know"
+    ]
+   ],
+   "audio": {
+    "fr": "audio/s063_fr.mp3",
+    "en": "audio/s063_en.mp3",
+    "wd": "audio/s063_wd.mp3"
+   },
+   "ms": {
+    "fr": 5030,
+    "en": 5140,
+    "wd": 20680
+   },
+   "bank": {
+    "fr": [
+     1613720,
+     5030
+    ],
+    "en": [
+     1619150,
+     5140
+    ],
+    "wd": [
+     1624690,
+     20680
+    ],
+    "wp": [
+     [
+      1624690,
+      2580
+     ],
+     [
+      1627670,
+      2170
+     ],
+     [
+      1630240,
+      2890
+     ],
+     [
+      1633530,
+      2400
+     ],
+     [
+      1636330,
+      2660
+     ],
+     [
+      1639390,
+      2210
+     ],
+     [
+      1642000,
+      2520
+     ]
+    ]
+   }
+  }
+ ],
+ "bank": {
+  "file": "bank.m4a",
+  "intro": [
+   400,
+   17690
+  ],
+  "silence": [
+   18490,
+   30000
+  ]
+ }
+}
